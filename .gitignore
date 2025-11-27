@@ -1,0 +1,28 @@
+# Virtual environment
+diabetes_env/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (если файлы большие)
+data/*.csv
+!data/.gitkeep
